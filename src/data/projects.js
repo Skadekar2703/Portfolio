@@ -2,7 +2,6 @@ export const projectCategories = [
   { id: 'all', label: 'All Projects' },
   { id: 'Website', label: 'Websites' },
   { id: 'Android App', label: 'Android Apps' },
-  { id: 'Desktop Application', label: 'Desktop Applications' },
 ];
 
 export const projects = [
@@ -224,28 +223,6 @@ export const projects = [
       'Bottom-tab navigation for Home, Explore, Bookings, and Profile',
     ],
     techStack: ['Kotlin', 'Jetpack Compose', 'Android SDK'],
-    demoUrl: '',
-    githubUrl: '',
-  },
-  {
-    id: 'crm-application',
-    title: 'CRM Application',
-    category: 'Desktop Application',
-    tagline: 'Business CRM & workflow management workspace',
-    description:
-      'A business CRM application with management dashboards and workflow interfaces.',
-    overview:
-      'A dedicated desktop-oriented Customer Relationship Management workspace designed to centralize leads, client records, deal stages, and team operational workflows in a clean, distraction-free interface.',
-    thumbnail: null,
-    aspectType: 'desktop-placeholder',
-    screenshots: [],
-    features: [
-      'Centralized client directory and lead pipeline tracking',
-      'Management dashboard for monitoring deal stages and follow-ups',
-      'Structured team workflow interfaces for daily business operations',
-      'Desktop-optimized layout designed for speed and clarity',
-    ],
-    techStack: ['Desktop Application', 'CRM & Workflow UI'],
     demoUrl: '',
     githubUrl: '',
   },
