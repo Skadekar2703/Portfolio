@@ -226,4 +226,37 @@ export const projects = [
     demoUrl: '',
     githubUrl: '',
   },
+  {
+    id: 'nursery-app',
+    title: 'Nursery App',
+    category: 'Android App',
+    tagline: 'Botanical plant shopping & care guide Android app',
+    description:
+      'A modern plant nursery e-commerce application featuring curated plant discovery, detailed care metrics, cart management, and streamlined checkout.',
+    overview:
+      'Nursery App delivers a refreshing botanical shopping experience on Android—combining curated Plant of the Month showcases, smart category filters, interactive plant care guides (moisture, light, watering), and a complete cart-to-checkout order flow.',
+    thumbnail: '/images/nursery-app/screen-01.jpg',
+    secondaryThumbnail: '/images/nursery-app/screen-02.jpg',
+    aspectType: 'mobile',
+    screenshots: [
+      { src: '/images/nursery-app/screen-01.jpg', caption: 'Explore Home & Plant of the Month Showcase' },
+      { src: '/images/nursery-app/screen-02.jpg', caption: 'Plant Detail & Care Metrics Overlay' },
+      { src: '/images/nursery-app/screen-08.jpg', caption: 'Botanical Shop & Category Filters' },
+      { src: '/images/nursery-app/screen-06.jpg', caption: 'Popular Plants Catalog Grid' },
+      { src: '/images/nursery-app/screen-04.jpg', caption: 'Plant Specs, Care Instructions & Recommendations' },
+      { src: '/images/nursery-app/screen-07.jpg', caption: 'Shopping Cart & Discount Summary' },
+      { src: '/images/nursery-app/screen-03.jpg', caption: 'Delivery Address Checkout Form' },
+      { src: '/images/nursery-app/screen-05.jpg', caption: 'Payment Selection & Order Summary' },
+      { src: '/images/nursery-app/screen-09.jpg', caption: 'Profile, Orders, Wishlist & Support' },
+    ],
+    features: [
+      'Curated Explore home featuring Plant of the Month and quick filter chips',
+      'Botanical Shop with live search, category pills, wishlist hearts, and quick-add controls',
+      'Detailed plant view displaying growth stage, moisture, light, watering, and care notes',
+      'Full cart, delivery address, payment selection, and profile order-tracking flow',
+    ],
+    techStack: ['Flutter', 'Dart', 'Android'],
+    demoUrl: '',
+    githubUrl: '',
+  },
 ];
